@@ -6,8 +6,8 @@ from w2v_utils import embed, SR
 ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"      # <-- paste the same ROOT line you used in extract_embeddings.py
 
 # usage: python realtime_demo_w2v.py [RAISE_T] [CLEAR_T]
-RAISE_T = float(sys.argv[1]) if len(sys.argv) > 1 else 0.70   # confidence that counts toward raising
-CLEAR_T = float(sys.argv[2]) if len(sys.argv) > 2 else 0.40   # confidence below which counts toward clearing
+RAISE_T = float(sys.argv[1]) if len(sys.argv) > 1 else 0.50   # confidence that counts toward raising
+CLEAR_T = float(sys.argv[2]) if len(sys.argv) > 2 else 0.30   # confidence below which counts toward clearing
 NEED_RAISE = 2        # consecutive high chunks needed to raise the alert
 NEED_CLEAR = 3        # consecutive low chunks needed to clear the alert
 SEED = 1              # change to sample different clips

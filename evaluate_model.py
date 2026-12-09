@@ -52,7 +52,7 @@ for _ in range(N_BOOT):
 def ci(v, scale=1.0):
     lo, hi = np.percentile(v, [2.5, 97.5])
     return f"{lo * scale:.2f} - {hi * scale:.2f}"
-print("\n95% CONFIDENCE INTERVALS (bootstrap, %d resamples)" % N_BOOT)
+print(f"\n95% CONFIDENCE INTERVALS (bootstrap, {N_BOOT} resamples)")
 print(f"  accuracy : {ci(accs, 100)} %")
 print(f"  AUC      : {ci(aucs)}")
 print(f"  EER      : {ci(eers, 100)} %")
