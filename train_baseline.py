@@ -1,3 +1,4 @@
+from config import ASV_PARQUET
 import pandas as pd
 import joblib
 from sklearn.model_selection import train_test_split
@@ -7,7 +8,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Load data
-df = pd.read_parquet(r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\archive (1)\ASVspoof2021_train_mfcc.parquet")
+df = pd.read_parquet(ASV_PARQUET)
 
 print("Label distribution:")
 print(df['label'].value_counts())

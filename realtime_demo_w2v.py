@@ -3,7 +3,7 @@ import numpy as np, librosa, joblib
 from w2v_utils import embed, SR
 
 # ---------------- settings ----------------
-ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"      # <-- paste the same ROOT line you used in extract_embeddings.py
+from config import DATA_ROOT as ROOT
 
 # usage: python realtime_demo_w2v.py [RAISE_T] [CLEAR_T]
 RAISE_T = float(sys.argv[1]) if len(sys.argv) > 1 else 0.50   # confidence that counts toward raising

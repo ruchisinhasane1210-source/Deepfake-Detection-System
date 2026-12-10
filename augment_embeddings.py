@@ -4,7 +4,7 @@ from scipy.signal import butter, sosfilt
 from w2v_utils import embed, SR
 
 # ---------------- settings ----------------
-ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"       # <-- same ROOT line as in extract_embeddings.py
+from config import DATA_ROOT as ROOT
 LIMIT = None                   # set to 20 for a quick test, then back to None
 SEED = 0
 # ------------------------------------------

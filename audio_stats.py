@@ -5,7 +5,7 @@ import numpy as np
 import soundfile as sf
 
 # ROOT must be the folder that directly contains: testing, training, validation
-ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"
+from config import DATA_ROOT as ROOT
 N_PER_GROUP = 150                 # clips sampled per split and class
 SPLITS = ["training", "validation", "testing"]
 EXT = (".wav", ".flac", ".mp3")

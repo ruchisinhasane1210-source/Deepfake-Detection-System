@@ -1,0 +1,21 @@
+# Core
+numpy
+scipy
+pandas
+pyarrow            # reads the ASVspoof parquet file
+scikit-learn
+joblib
+matplotlib
+seaborn
+
+# Audio
+librosa
+soundfile
+sounddevice        # live microphone mode in live_alert_demo.py
+
+# wav2vec2 features (final model)
+torch
+transformers
+
+# Only needed to retrain the CNN baseline (train_cnn.py); the saved scores are enough for evaluation
+tensorflow

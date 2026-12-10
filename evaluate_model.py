@@ -84,8 +84,8 @@ print(f"  average chunks flagged       : real calls {frac['real'] * 100:.1f}%, f
 # ---------- 4) comparison with the earlier baseline ----------
 print("\nCOMPARISON ON THE SAME TEST SPLIT")
 print("  model                                  accuracy    AUC     EER")
-print("  Random Forest on MFCC (baseline)         71.57%   0.8360  26.84%")
-print("  CNN on mel-spectrograms                  62.99%   0.8150  26.84%")
+print("  Random Forest on MFCC (baseline)         71.81%   0.8480  24.39%")
+print("  CNN on mel-spectrograms                  62.99%   0.8147  26.72%")
 print(f"  wav2vec2 + augmentation (final)        {accuracy_score(y, pred) * 100:7.2f}%   "
       f"{roc_auc_score(y, p):.4f}  {eer(y, p) * 100:5.2f}%")
 

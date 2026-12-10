@@ -1,6 +1,7 @@
+from config import ASV_PARQUET
 import pandas as pd
 
-df = pd.read_parquet(r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\archive (1)\ASVspoof2021_train_mfcc.parquet")
+df = pd.read_parquet(ASV_PARQUET)
 
 print("Shape:", df.shape)
 print("\nColumn names:")

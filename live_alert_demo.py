@@ -16,7 +16,7 @@ print("Loading wav2vec2 model (takes a few seconds)...")
 from w2v_utils import embed, SR
 
 # ---------------- settings ----------------
-ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"      # <-- same ROOT line as in extract_embeddings.py (simulated modes only)
+from config import DATA_ROOT as ROOT
 
 RAISE_T = 0.50        # fake confidence that counts toward raising the alert
 CLEAR_T = 0.30        # fake confidence below which counts toward clearing it

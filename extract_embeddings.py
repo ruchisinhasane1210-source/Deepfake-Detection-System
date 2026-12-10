@@ -1,7 +1,7 @@
 import os, glob, numpy as np, torch, librosa
 from transformers import Wav2Vec2FeatureExtractor, Wav2Vec2Model
 
-ROOT = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\for-rerec\for-rerecorded"      # <-- change this
+from config import DATA_ROOT as ROOT
 MODEL = "facebook/wav2vec2-base"
 SR = 16000
 CLIP = 2 * SR                    # 2 seconds

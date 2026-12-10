@@ -8,7 +8,7 @@ from sklearn.model_selection import train_test_split
 # ---------------- Settings ----------------
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(HERE, "baseline_rf.pkl")
-PARQUET = r"D:\Ruchi\Ruchi_Study\SY_IT-E_Ruchi\EDI\archive (1)\ASVspoof2021_train_mfcc.parquet"
+from config import ASV_PARQUET as PARQUET
 
 THRESHOLD = 0.70        # fake-confidence needed to count a chunk as suspicious
 CONSECUTIVE = 2         # suspicious chunks in a row needed to raise the alert
